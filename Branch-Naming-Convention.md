@@ -1,5 +1,3 @@
-# Branch Naming Convention
-
 ## 형식
 `<type>/<description>-#<issue-number>`
 
