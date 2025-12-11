@@ -12,7 +12,11 @@
 | `test/` | 테스트 관련 |
 
 ## 예시
-feature/team-api-#2 feature/meeting-crud-#3 fix/auth-bug-#4 refactor/api-structure-#5 docs/api-documentation-#6
+- feature/team-api-#2 
+- feature/meeting-crud-#3 
+- fix/auth-bug-#4 
+- refactor/api-structure-#5 
+- docs/api-documentation-#6
 
 ## 규칙
 1. 소문자와 하이픈(-)만 사용
